@@ -106,7 +106,6 @@ BLOCKLISTS = [
     ("Spamhaus DROPv6",    "https://www.spamhaus.org/drop/dropv6.txt"),
     ("Emerging Threats",   "https://rules.emergingthreats.net/blockrules/compromised-ips.txt"),
     ("Feodo Tracker",      "https://feodotracker.abuse.ch/downloads/ipblocklist.txt"),
-    ("URLhaus",            "https://urlhaus.abuse.ch/downloads/text_online/"),
     ("CI Army",            "https://cinsscore.com/list/ci-badguys.txt"),
     ("Clean Talk",         "https://raw.githubusercontent.com/firehol/blocklist-ipsets/refs/heads/master/cleantalk_1d.ipset"),
     ("Binary Defense",     "https://www.binarydefense.com/banlist.txt"),
@@ -130,7 +129,8 @@ BLOCKLISTS = [
     ("PHP Spammers",       "https://raw.githubusercontent.com/firehol/blocklist-ipsets/refs/heads/master/php_spammers_7d.ipset"),
     ("list.rtbh.com.tr",   "https://list.rtbh.com.tr/output.txt"),
     ("DataShield-BL",      "https://gitlab.com/duggytuxy/Data-Shield-IPv4-Blocklist/-/raw/main/prod_data-shield_ipv4_blocklist.txt"),
-    # ("Bitwire",          "https://raw.githubusercontent.com/bitwire-it/ipblocklist/main/inbound.txt"),
+    # ("URLhaus",            "https://urlhaus.abuse.ch/downloads/text_online/"),
+    # ("Bitwire",            "https://raw.githubusercontent.com/bitwire-it/ipblocklist/main/inbound.txt"),
 ]
 
 # --- DYNAMIC WHITELIST ---
