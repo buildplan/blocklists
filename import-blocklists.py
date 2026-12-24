@@ -129,6 +129,8 @@ BLOCKLISTS = [
     ("PHP Spammers",       "https://raw.githubusercontent.com/firehol/blocklist-ipsets/refs/heads/master/php_spammers_7d.ipset"),
     ("list.rtbh.com.tr",   "https://list.rtbh.com.tr/output.txt"),
     ("DataShield-BL",      "https://gitlab.com/duggytuxy/Data-Shield-IPv4-Blocklist/-/raw/main/prod_data-shield_ipv4_blocklist.txt"),
+    ("CINS",            "https://https://cinsscore.com/list/ci-badguys.txt"),
+
     # ("URLhaus",            "https://urlhaus.abuse.ch/downloads/text_online/"),
     # ("Bitwire",            "https://raw.githubusercontent.com/bitwire-it/ipblocklist/main/inbound.txt"),
 ]
